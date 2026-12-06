@@ -24,3 +24,4 @@ Limits: 1-30 nights, 1-4 guests, 10-digit mobile.
 
 Pages: `/` (book), `/confirmation?id=1` (confirmation), `/bookings` (all bookings).
 "# FSD-II" 
+"# FSD-II" 
